@@ -1,6 +1,6 @@
 # Welcome to the bess wiki!
 
-## Available Digital Components
+## Available Digital Components (Outdated: Will update soon)
 - Flip Flops
   - JK Flip Flop
   - SR Flip Flop
